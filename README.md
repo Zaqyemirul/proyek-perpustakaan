@@ -16,4 +16,4 @@ Aplikasi manajemen perpustakaan berbasis web yang dibangun menggunakan **Laravel
 ## Cara Instalasi Lokal
 1. Clone repository ini:
    ```bash
-   git clone [https://github.com/Zaqyemirul/proyek-perpustakaan.git](https://github.com/Zaqyemirul/proyek-perpustakaan.git)
+   git clone [https://github.com/Zaqyemirul/proyek-perpustakaan.git]
